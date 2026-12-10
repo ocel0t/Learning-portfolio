@@ -11,6 +11,8 @@ This repository documents my professional development and training progress
 
 ## Study in progress
 
+- [Cysa+ preparation cource](cysa+_dion.md)
 - [TryHackMe SOC level 2](thm_soc2.md)
+
 
   
